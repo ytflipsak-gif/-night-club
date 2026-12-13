@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#09090d" />
+  <title>NIGHT CLUB</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand"><div class="brand-mark">N</div><div><div class="brand-name">NIGHT CLUB</div><div class="brand-sub">ARCADE EXPERIENCE</div></div></div>
+      <button class="avatar" id="profileButton" aria-label="Профиль">♟</button>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow"><span class="live-dot"></span> ДОБРО ПОЖАЛОВАТЬ В ИГРУ</div>
+      <h1>ТВОЯ НОЧЬ.<br><span>ТВОИ ПРАВИЛА.</span></h1>
+      <p>Играй, выполняй задания и собирай виртуальные очки.</p>
+      <div class="balance-card">
+        <div><div class="muted-label">ТВОЙ БАЛАНС</div><div class="balance"><span id="balance">1 000</span><small>NC</small></div><div class="balance-note">Только игровые очки · без денежной ценности</div></div>
+        <div class="coin-orb">✦</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading"><div><div class="kicker">ВЫБИРАЙ РЕЖИМ</div><h2>Игровая зона</h2></div><span class="pill">5 РЕЖИМОВ</span></div>
+      <div class="game-grid">
+        <button class="game-card wheel-card" data-game="wheel"><span class="game-icon">◉</span><span class="game-title">Колесо удачи</span><span class="game-desc">Крути и забирай очки</span><span class="card-arrow">↗</span></button>
+        <button class="game-card slot-card" data-game="slots"><span class="game-icon">▣</span><span class="game-title">Аркадные слоты</span><span class="game-desc">Собери комбинацию</span><span class="card-arrow">↗</span></button>
+        <button class="game-card bonus-card" data-game="bonus"><span class="game-icon">✧</span><span class="game-title">Ежедневный бонус</span><span class="game-desc">Заглядывай каждый день</span><span class="card-arrow">↗</span></button>
+        <button class="game-card reaction-card" data-game="reaction"><span class="game-icon">⚡</span><span class="game-title">Реакция</span><span class="game-desc">Проверь скорость</span><span class="card-arrow">↗</span></button>
+        <button class="game-card leaderboard-card" data-game="leaders"><span class="game-icon">♛</span><span class="game-title">Таблица лидеров</span><span class="game-desc">Сравни результаты</span><span class="card-arrow">↗</span></button>
+      </div>
+    </section>
+
+    <section class="section activity">
+      <div class="section-heading"><div><div class="kicker">ТВОЙ ПРОГРЕСС</div><h2>Активность</h2></div></div>
+      <div class="stats-row"><div class="stat"><strong id="plays">0</strong><span>ИГР СЫГРАНО</span></div><div class="stat"><strong id="best">—</strong><span>ЛУЧШАЯ РЕАКЦИЯ</span></div><div class="stat"><strong id="streak">0</strong><span>ДНЕЙ ПОДРЯД</span></div></div>
+    </section>
+    <footer>18? Нет — NIGHT CLUB ARCADE · ВИРТУАЛЬНЫЕ ОЧКИ БЕЗ ДЕНЕЖНОЙ ЦЕННОСТИ</footer>
+  </main>
+
+  <nav class="bottom-nav"><button class="nav-item active" data-scroll="top">⌂<span>Главная</span></button><button class="nav-item" data-game="leaders">♛<span>Рейтинг</span></button><button class="nav-item" id="navProfile">♟<span>Профиль</span></button></nav>
+
+  <div class="modal-backdrop" id="modal">
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="close" id="closeModal">×</button>
+      <div class="kicker" id="modalKicker">NIGHT CLUB</div><h2 id="modalTitle">Игра</h2>
+      <div id="modalBody"></div>
+    </section>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
